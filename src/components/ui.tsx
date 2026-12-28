@@ -797,6 +797,8 @@ export function SiteFooter() {
           {isEn
             ? `one person's toolbox — ${total} tools, © 2026`
             : `一个人写的一只纸盒：${total} 件工具 · 2026`}
+          {" "}·{" "}
+          <a className="hover:text-acc transition-colors" href="/dailybox/LICENSE">Licensed under MITNC-1.1</a>
         </p>
       </div>
     </footer>
